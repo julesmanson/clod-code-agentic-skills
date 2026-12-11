@@ -1,7 +1,7 @@
 ---
 name: thought-experiment
-version: 0.6.0-alpha
-description: Runs an evidence-based failure-scenario audit of any target, verifying claims against live sources before fixing. Triggered by "thought experiment."
+version: 0.8.0-alpha
+description: Runs an evidence-based failure-scenario audit of any target, verifying claims against live sources before fixing. Triggered by "thought experiment" or "thot exp."
 user-invocable: true
 allowed-tools:
   - Read
@@ -12,27 +12,34 @@ allowed-tools:
   - WebSearch
   - Edit
   - Write
+  - mcp__playwright__browser_navigate
+  - mcp__playwright__browser_snapshot
+  - mcp__playwright__browser_console_messages
+  - mcp__playwright__browser_network_requests
+  - mcp__playwright__browser_evaluate
+  - mcp__playwright__browser_take_screenshot
 ---
 
-# Thought Experiment ver 0.6.0 alpha — Rigorous Failure-Scenario Audits and Fixes
+# Thought Experiment ver 0.8.0 alpha
 
-**Trigger:** the phrase "thought experiment," and only that phrase — no inferred equivalents. Never runs without an explicit ask and a clear target — this is deliberate, not autonomous.
+**Trigger:** only the exact phrases "thought experiment" or "thot exp" — no inferred equivalents beyond these two — needs an explicit ask and a clear target; deliberate, never autonomous.
 
-**Scope:** target-agnostic. A single file, a whole project, a config, an API contract, an infrastructure setup — anything that makes claims (about its own behavior, its structure, or about something it depends on) that could be wrong.
+**Scope:** target-agnostic — a file, project, config, or anything making a claim (about itself, its structure, or a dependency) that could be wrong.
 
-**What makes this different from a normal review:** two things. First, it produces concrete scenarios — "given this input/this state, here's exactly what breaks and why" — not vague "this could be cleaner" suggestions. Second, it specifically hunts for claims the target makes about how something *outside itself* behaves, since that class of claim is the one most likely to be quietly wrong from memory rather than caught by reading the target's own logic.
+**Unlike a normal review:** concrete scenarios (exact input/state → exact break, not vague suggestions), plus a hunt for claims about something *outside* the target — most likely wrong from memory, missed by reading the target alone.
 
-**Pre-round commit check (safety rail):** sternly ask for, and recommend, a commit/push of any existing uncommitted changes before engaging in a round. A clean checkpoint beforehand means the round itself can always be rolled back to it if it does any damage.
+**Safety rail:** sternly recommend committing/pushing uncommitted changes first, so the round is rollback-safe.
 
 ## Process
 
-1. **Read the target fresh.** Pull its current, real state — files, configs, whatever it consists of — don't rely on earlier context about what it's supposed to contain.
-2. **Enumerate its dependencies.** Whatever the target treats as ground truth outside itself: for a script — imported libraries, APIs called, CLI tools and their flags, environment/config assumptions; for a service or cloud setup — other services it talks to, permissions/IAM, DNS, certs, third-party APIs, network paths; for a document — every factual claim it makes about how something else behaves. Build this list deliberately — step 4 verifies it, and a skipped dependency is a skipped chance to catch a real bug. When the target is headed to deployment specifically, also check: rollback safety, dev/prod config parity, secrets handling, the stated compatibility baseline, and first-load/real-condition performance versus dev-only testing — these don't always surface from a purely generic dependency scan. For paired documentation (a README and its SKILL.md, or docs and the code/config they describe), treat each file's claims about what the other says or does as a dependency to verify — and separately, check whether established formatting conventions (bold/casing treatment of enumerated values, heading style) are applied consistently within the target and across its sibling files, only where such a convention actually exists to check against.
-3. **Construct concrete failure-scenario thought experiments.** Specific inputs or states that lead to a specific wrong output, crash, or security hole — not general impressions. Don't fix a scenario count in advance; keep generating them until the target's actual risk surface feels covered, not until an arbitrary number is hit.
-4. **Verify every dependency-behavior claim a scenario hinges on** against a live or authoritative source — real docs, an actual API response, the tool's real output — rather than trusting memory. This step is usually where the highest-value findings are.
-5. **Ask how fixes should be authorized, once, before applying any — CRUD options.** Read is always freely granted, never gated; only Create/Update/Delete get authorized. Blanket (every confirmed finding, no further asks), process (confirm once per round, not per file within it), file (confirm before moving to the next file's fixes), or every CRUD step (confirm each individual edit) — whichever the user picks holds for the rest of the run. Blanket covers routine confirmed findings, not an unconditional override: a genuinely surprising or higher-risk finding than what the user had in mind when granting it still gets paused on and asked about.
-6. **Apply fixes** for confirmed findings, at the authorized granularity.
-7. **Re-run this same process against the fixed state.** A fix can introduce its own new problem — an accuracy fix that makes something else inconsistent, a corrected claim that breaks a different assumption elsewhere. The loop isn't done until a pass turns up nothing new.
-8. **Report.** State each scenario's pass/fail plainly. Give full detail only for confirmed failures, or when detail is explicitly asked for — a clean pass doesn't need an essay written about it. Tag each failure as blocking (must fix before deploy/ship) or non-blocking (safe to ship, fix after) so the report doubles as a go/no-go input, not just a findings list. Close every run with one consolidated enumerated summary, not just scenario-by-scenario mentions scattered through the process — scaled to scope: a multi-target run (several files, several skills) gets one section per target; a single clean target gets one plain verdict line, not padded ceremony.
+1. **Ask once about a pre-run `/code-review` if the target is diff-shaped** (uncommitted work, or a PR/branch) — cheaper, clears easy bugs first. Skip for non-diff targets (a doc, config, or project): nothing for it to review.
+2. **Read the target fresh.** Its current, real state — not earlier context about what it's supposed to contain.
+3. **Enumerate its dependencies.** Ground truth outside the target: script — imports, APIs, CLI flags, config assumptions; service/cloud — other services, permissions/IAM, DNS, certs, third-party APIs, network paths; document — every factual claim about something else's behavior; deployment-bound — also rollback safety, dev/prod config parity, secrets handling, compatibility baseline, first-load/real-condition performance vs. dev-only testing. Paired docs (a README/SKILL.md pair, or docs and code): treat each file's claims about the other as a dependency too, and check formatting conventions (bold/casing, heading style) for consistency where one exists.
+4. **Construct concrete failure-scenario thought experiments.** Specific inputs/states → a specific wrong output, crash, or security hole, not a vague impression. No fixed count — generate until the risk surface feels covered, not until a number is hit.
+5. **Verify every dependency-behavior claim a scenario hinges on** against a live or authoritative source — real docs, an API response, real tool output, a rendered page — not memory. Usually the highest-value step.
+6. **Ask once how fixes get authorized — CRUD options.** Read is free; only Create/Update/Delete are gated. Blanket (no more asks), process (per round), file (per file), or every step (per edit) — holds for the run; blanket still pauses on a surprising or higher-risk finding.
+7. **Apply fixes** for confirmed findings, at the authorized granularity.
+8. **Re-run this process against the fixed state.** A fix can break something else — an accuracy fix creating a new inconsistency, a corrected claim breaking a different assumption. Not done until a pass finds nothing new.
+9. **Report.** Pass/fail plainly; detail only for confirmed failures or on request. Tag blocking (fix before deploy/ship) or non-blocking (ship now, fix after) as a go/no-go input, then close with one summary scaled to scope — a section per target on multi-target runs, one verdict line on a single clean target.
 
-New line, close every report with `thought experiment`.
+New line, close every report with `thought-experiment` in bold.

@@ -1,6 +1,6 @@
-# Thought Experiment ver 0.6.0 alpha
+# Thought Experiment ver 0.8.0 alpha
 
-**Caution:** alpha, not beta. The established core — dependency verification, failure-scenario construction — has real mileage: partially tested across real use, mostly successful, with occasional minor misses on a step or a missed bug, but no catastrophic failure ever observed. The newest additions specifically (sibling-file/formatting checks, the fix-authorization question, the consolidated closing report) haven't been through any real rounds yet, which is what's actually driving the alpha designation. This skill touches files directly via Edit/Write, so extra scrutiny is warranted on the new parts until they've logged substantial use.
+**Caution:** alpha, not beta. The established core — dependency verification, failure-scenario construction — has real mileage: partially tested across real use, mostly successful, with occasional minor misses on a step or a missed bug, but no catastrophic failure ever observed. The newest additions specifically (sibling-file/formatting checks, the fix-authorization question, the consolidated closing report, Playwright-based runtime verification) haven't been through any real rounds yet, which is what's actually driving the alpha designation. This skill touches files directly via Edit/Write and can navigate/inspect a live browser via Playwright, so extra scrutiny is warranted on the new parts until they've logged substantial use.
 
 **Rigorous Failure-Scenario Audits and Fixes** — [← back to Clod Code Agentic Skills](../README.md)
 
@@ -17,13 +17,27 @@ Two things set it apart:
 1. **Concrete scenarios, not vague suggestions.** Every finding takes the shape "given this input or state, here's exactly what breaks and why" — not "this could be cleaner."
 2. **A deliberate pass over dependencies.** Most bugs live in a target's own logic and get caught by ordinary review. With this skill, you also get an inventory of what the target *depends on* — libraries, CLI flags, APIs, service defaults, permissions, and other outside assumptions — with those claims checked against a live source. This is where high-value findings often appear, because outside behavior is easy to remember incorrectly and difficult to catch by reading the target alone. For paired documentation (a README and its SKILL.md, or docs and the code they describe), each file's claims about the other count as a dependency too, and established formatting conventions get checked for consistency across both, where one actually exists. When the target is headed to deployment, the dependency pass also covers rollback safety, dev/prod config parity, secrets handling, the stated compatibility baseline, and first-load/real-condition performance versus dev-only testing.
 
+## Why not just `/code-review`?
+
+Short version: Claude Code's built-in `/code-review` finds bugs and cleanup opportunities in a diff. This skill verifies claims against reality, on any target — a diff included, but not required.
+
+Concretely:
+
+- **Scope.** `/code-review` needs something to review — a current diff, a branch, a PR. This skill can point at a static file, a whole doc, or a config with nothing changed at all, and ask "is what this still says true."
+- **What gets hunted.** `/code-review`'s job is bugs and cleanup *in code that changed*. This skill specifically hunts claims a target makes about something *outside itself* — a doc describing code, one file describing another, a comment citing a file that may no longer exist — verified against a live source instead of trusted from memory. That's a different failure class than a diff review is built to see, not a narrower version of the same one.
+- **Loop vs. pass.** This skill re-runs itself against its own fixes until a pass turns up nothing new (see "Using it" below). `/code-review`'s effort levels scale how much one pass covers, not a fix-then-reverify cycle.
+
+Where it's honestly not better: pointed at a live diff, `/code-review` has more raw throughput for pure bug-hunting — parallel review agents, structured confidence scoring, direct PR-comment posting. That infrastructure isn't something this skill tries to match. The case for this skill being the more effective tool *overall* rests on territory `/code-review` doesn't reach at all: claims that are quietly wrong with no diff in sight, caught by actually checking them instead of trusting a target's own description of its dependencies. In this repo's own history, that's caught real bugs no diff review would have had a reason to go looking for — a fabricated license key and a wrong CLI flag (see "Where this came from" above), and, elsewhere, a doc citing a file that no longer exists.
+
 ## Using it
 
-Say "thought experiment" — that exact phrase, with no inferred equivalents — naming the target. It never runs without both an explicit ask and a clear target.
+To invoke it say either of the two phrases "thought experiment" or "thot exp" (shortened form) — naming the target along with a goal. It never runs without both an explicit ask and a clear target.
 
-Before a round starts, expect a serious request to commit or push any existing uncommitted changes first. It's a safety rail — a clean checkpoint beforehand means the round itself can always be rolled back to it if something goes wrong.
+Before a round starts, expect a serious request to commit or push any existing uncommitted changes first. It's a safety rail — a clean checkpoint beforehand means the round itself can always be rolled back to it if something goes wrong. Aside a blip or two (uncaught potential bugs but regularly catches others), no catastrophic changes were ever observed.
 
-There is no fixed number of scenarios or passes. Expect a fresh reading of the target, a dependency inventory, concrete failure scenarios, live checks of outside claims, a one-time question on how to authorize fixes using four CRUD options — blanket, process (per round), file (per file), or every CRUD step (per edit); Read is always free, only Create/Update/Delete get gated, and blanket still pauses on anything genuinely surprising — fixes applied at that granularity, and a repeat audit until a pass turns up nothing new. Findings use pass/fail tags, blocking or non-blocking, detailed only where it's a confirmed failure or asked for. Every run closes with one consolidated summary — a section per target on a multi-target run, one plain verdict line on a single clean target — then a new line with `thought experiment`.
+If the target is diff-shaped — uncommitted work, a branch, a PR — expect a one-time ask too: whether to run `/code-review` first as a fast preliminary pass before this slower audit begins (see ["Why not just `/code-review`?"](#why-not-just-code-review) above). Skipped entirely for a non-diff target — a doc, a config, a whole project with nothing changed — since there's nothing for `/code-review` to review there.
+
+There is no fixed number of scenarios or passes. Expect a fresh reading of the target, a dependency inventory, concrete failure scenarios, live checks of outside claims, a one-time question on how to authorize fixes using four CRUD options — blanket, process (per round), file (per file), or every CRUD step (per edit); Read is always free, only Create/Update/Delete get gated, and blanket still pauses on anything genuinely surprising — fixes applied at that granularity, and a repeat audit until a pass turns up nothing new. Findings use pass/fail tags, blocking or non-blocking, detailed only where it's a confirmed failure or asked for. Every run closes with one consolidated summary — a section per target on a multi-target run, one plain verdict line on a single clean target.
 
 ## Related skills
 
