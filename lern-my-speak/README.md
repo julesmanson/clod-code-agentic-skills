@@ -1,6 +1,6 @@
-# Lern My Speak ver 1.0.0 beta
-
 <img src="./clod-slackers.svg" width="570" height="518" alt="Two tall, slouching cartoon teenagers smirking and mumbling, with tiny orange-headed Clod standing between their feet, looking up.">
+
+# Lern My Speak ver 1.0.0 beta
 
 **A toy skill and a shorthand skill, at once** — [← back to Clod Code Agentic Skills](../README.md)
 

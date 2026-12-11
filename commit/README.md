@@ -1,6 +1,6 @@
-# Commit ver 0.7.0 beta
-
 <img src="./clod-straitjacket.svg" width="420" height="340" alt="Clod, the blockhead orange-headed cartoon character wrapped in a white straitjacket, with the tagline: git it now before they commit you">
+
+# Commit ver 0.7.0 beta
 
 **Caution:** a rare missed push has occurred across real use. Mitigated by the closing verdict below — Failed, Commit, or Commit and push to [repo] — making a miss exceedingly unlikely to occur unnoticed.
 
