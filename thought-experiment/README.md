@@ -1,5 +1,7 @@
 # Thought Experiment ver 1.0.0 beta
 
+<img src="./clod-einstein.svg" width="208" height="175" alt="A blocky orange-headed cartoon character styled as Albert Einstein, with wild white hair framing the head and a fat white mustache.">
+
 **Caution:** beta, not stable. The established core has real mileage: partially tested across real use, regularly catching real bugs with just a blip or two of its own (an uncaught miss here, a missed step there), but no catastrophic failure ever observed. The newest additions specifically (sibling-file/formatting checks, the fix-authorization question, the consolidated closing report, Playwright-based runtime verification, the combined onboarding checks, the subagent final pass) haven't been through any real rounds yet, which is what's actually driving the beta designation. This skill touches files directly via Edit/Write, can navigate/inspect a live browser via Playwright, and can spawn a subagent, so extra scrutiny is warranted on the new parts until they've logged substantial use.
 
 **Rigorous Failure-Scenario Audits and Fixes** — [← back to Clod Code Agentic Skills](../README.md)
