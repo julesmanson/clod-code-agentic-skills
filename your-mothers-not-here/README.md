@@ -1,4 +1,4 @@
-# Your Mother's Not Here ver 1.0.5 beta
+# Your Mother's Not Here ver 1.1.0 beta
 
 <img src="./clod-scolded.svg" width="600" height="660" alt="A 1950s-catalog-style mother stands with hands on hips, looking sternly down at Clod, the blocky orange-headed cartoon character, who sits on the floor playing amid scattered toy blocks and a ball.">
 
@@ -6,27 +6,27 @@
 
 **Claude-Generated Backroom File Cleanup** — [← back to Clod Code Agentic Skills](../README.md)
 
-Two keyworded operations: **backroom** (old session transcripts, sandbox-style scratch, Playwright/screenshot artifacts) and **amnesia** (stale/redundant memory cleanup + consolidation). The specifics below reflect one person's workflow, not a universal standard. Backroom defaults to keeping the last two chat logs. Amnesia's own calls — what counts as "stale" memory content, whether merging those memory files is worth it — are left as judgment, not given a default. Read [`SKILL.md`](./SKILL.md) in full and edit it to match your own situation before trusting it with anything you can't afford to lose.
+Two keyworded operations: **backroom** (session transcripts, `.claude`'s own backroom subfolders, sandbox scratch, Playwright/screenshot artifacts) and **amnesia** (stale/redundant memory cleanup + consolidation). The specifics reflect one person's workflow, not a universal standard — amnesia's calls (what's "stale," whether merging helps) get no default. Read [`SKILL.md`](./SKILL.md) in full and edit it to match your situation before trusting it with anything irreplaceable.
 
 ## Where this came from
 
-This came out of an actual cleanup pass on a long-running project: 40+ small memory files consolidated into 3 type-organized ones, superseded component drafts cleared from a `GENERATED/` folder after confirming by content (not filename) that they were dead, and old session transcripts deleted down to a user-chosen set. Each step started with a listing and a question before anything irreversible happened — this skill generalizes that rhythm into two named operations.
+Grew from an actual cleanup pass on a long-running project: 40+ memory files consolidated into 3 type-organized ones, superseded `GENERATED/` drafts cleared after confirming by content (not filename) they were dead, old transcripts deleted to a user-chosen set — each step starting with a listing and a question before anything irreversible. This skill generalizes that rhythm into two named operations.
 
 ## What backroom and amnesia do
 
-- **`backroom`** — files. Always lists available chat logs and asks *which to keep* before touching any transcript — never skipped, though it defaults to the last two if you don't specify otherwise. Standard artifacts (Playwright output — `.playwright-mcp/` or loose root-level screenshots, depending on whether a call passed `filename` — caches, shell snapshots) clear without ceremony; sandbox-style drafts (`tmp/`, `scratch/`, or similar) only get deleted when literally named `temp`/`old`/`draft` and superseded by a current file — and even then, only after their content is actually checked to confirm it's dead, not just their filename. A folder literally named `GENERATED/` is never touched at all — deletion rights there belong to the user alone, same standing as `memory/`.
-- **`amnesia`** — memory. Never runs unprompted; needs the keyword named explicitly, or an explicit yes after backroom offers it. Removes stale content and redundancies automatically once triggered (both verified against the current codebase, not assumed from age), then reports the resulting file count and average length, then asks a plain yes/no on merging the rest into fewer type-organized files — asked after the safe cleanup, with real numbers, not blind upfront.
+- **`backroom`** — files. Inventories everything first (transcripts, `.claude`'s backroom subfolders — `backups/`, `cache/`, `file-history/`, `ide/`, `sessions/`, `shell-snapshots/` — sandbox scratch, Playwright output), then asks once: delete all, delete partial (keep the N most recent/live, default last two), or keep all — one question, nothing clears without it. Sandbox drafts (`tmp/`, `scratch/`, similar) only count as candidates when named `temp`/`old`/`draft` and superseded, content-confirmed dead, never by filename alone. `GENERATED/` is never touched — deletion rights belong to the user alone, same as `memory/`.
+- **`amnesia`** — memory. Never unprompted; needs "amnesia" named explicitly, or a yes after backroom offers it. Removes stale content and redundancies once triggered (verified against the codebase, not assumed from age), reports the resulting file count and average length, then asks a plain yes/no on merging into fewer type-organized files — informed by real numbers, not blind upfront.
 
 ## Using it
 
-Invoke by name — "your mother's not here," or either alternative phrasing "your mother isn't here" / "your mother is not here." That alone opens a dialog for specifics on both operations: which chat logs `backroom` should keep (default: last two), and whether to also run `amnesia` (no default — a judgment call). Skip any part of that dialog by giving specifics directly in the call itself — name `amnesia` explicitly (e.g. *"your mothers not here do amnesia too"*), say which logs to keep, or both — and only what's left unanswered gets asked. Expect a non-destructive listing first, content checks on anything ambiguous, a two-lens report (prune? what's lost?) at moderate detail, and a clear accounting of what was actually removed once it acts. Every run closes with one consolidated summary report, then a new line with `your mothers not here`.
+Invoke by name — "your mother's not here" (or "your mother isn't here"/"your mother is not here") — which opens the dialog above for both operations. Skip any part by giving specifics in the call itself: name `amnesia` explicitly (e.g. *"your mothers not here do amnesia too"*), give backroom's answer, or both. Live entries stay excluded from deletion no matter which of the three is picked. Expect content checks on anything ambiguous, a two-lens report (prune? what's lost?) at moderate detail, and a clear accounting of what was removed once it acts. Every run closes with one summary, then a new line with `your mothers not here`.
 
 ## Related skills
 
-- [Commit](../commit) — the same discipline from the other direction: an irreversible action (deletion here, a push there) that only ever runs behind an explicit ask, never on a good moment alone.
-- [Thought Experiment](../thought-experiment) — shares the "verify by content or a live source, never by assumption" discipline that governs both backroom's content-before-filename rule and amnesia's stale-content check.
-- [Don't Pollute Comments](../dont-pollute-comments) — the same stale-content discipline from a different angle: amnesia's "verify before deleting or editing, never assume stale from age alone" and that skill's "fix only what's gone stale, preserve everything else" are the same instinct applied to memory files versus code comments.
-- [Autonomon](../autonomon) — its memory-cap mini-skill flags before a new memory file would exceed a set ceiling; when lowering that ceiling means consolidating below the current file count, that's amnesia's job to actually carry out, not memory-cap's.
+- [Commit](../commit) — same irreversible-action-behind-an-explicit-ask discipline, opposite direction (push vs. delete).
+- [Thought Experiment](../thought-experiment) — same "verify by content or a live source, never by assumption" discipline.
+- [Don't Pollute Comments](../dont-pollute-comments) — same "fix only what's gone stale" instinct, applied to memory instead of code comments.
+- [Autonomon](../autonomon) — its memory-cap mini-skill flags an approaching file-count ceiling; fixing that is amnesia's job, not memory-cap's.
 
 ## Disclaimer
 
