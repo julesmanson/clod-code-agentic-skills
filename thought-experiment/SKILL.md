@@ -1,6 +1,6 @@
 ---
 name: thought-experiment
-version: 0.9.0-alpha
+version: 1.0.0-beta
 description: Runs an evidence-based failure-scenario audit of any target, verifying claims against live sources before fixing. Triggered by "thought experiment" or "thot exp."
 user-invocable: true
 allowed-tools:
@@ -21,7 +21,7 @@ allowed-tools:
   - mcp__playwright__browser_take_screenshot
 ---
 
-# Thought Experiment ver 0.9.0 alpha
+# Thought Experiment ver 1.0.0 beta
 
 **Trigger:** only the exact phrases "thought experiment" or "thot exp" — no inferred equivalents beyond these two — needs an explicit ask and a clear target; deliberate, never autonomous.
 
