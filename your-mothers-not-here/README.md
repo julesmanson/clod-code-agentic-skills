@@ -15,7 +15,7 @@ Grew from an actual cleanup pass on a long-running project: 40+ memory files con
 ## What backroom and amnesia do
 
 - **`backroom`** — files. Inventories everything first (transcripts, `.claude`'s backroom subfolders — `backups/`, `cache/`, `file-history/`, `ide/`, `sessions/`, `shell-snapshots/` — sandbox scratch, Playwright output), then asks once: delete all, delete partial (keep the N most recent/live, default last two), or keep all — one question, nothing clears without it. Sandbox drafts (`tmp/`, `scratch/`, similar) only count as candidates when named `temp`/`old`/`draft` and superseded, content-confirmed dead, never by filename alone. `GENERATED/` is never touched — deletion rights belong to the user alone, same as `memory/`.
-- **`amnesia`** — memory. Never unprompted; needs "amnesia" named explicitly, or a yes after backroom offers it. Removes stale content and redundancies once triggered (verified against the codebase, not assumed from age), reports the resulting file count and average length, then asks a plain yes/no on merging into fewer type-organized files — informed by real numbers, not blind upfront.
+- **`amnesia`** — memory. Never unprompted; needs "amnesia" named explicitly, or a yes after backroom offers it. Removes stale content and redundancies once triggered (verified against the codebase, not assumed from age), reports the resulting file count and average length, then asks a plain yes/no on merging into fewer type-organized files, never below the 4 official memory types (`user`/`feedback`/`project`/`reference`) — informed by real numbers, not blind upfront.
 
 ## Using it
 

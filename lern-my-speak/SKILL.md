@@ -36,6 +36,7 @@ This is one person's own glossary, kept short on purpose so it's easy to hand-ed
 - **prolly** — probably
 - **splain** — explain
 - **stinking** — thinking
+- **going subnuclear / subatomic** — spawn a subagent for a particular task
 - **thot** — thought
 - **toll** — told
 - **trannie / trans** — transfer or transparent depending on context

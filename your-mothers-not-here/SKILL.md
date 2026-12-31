@@ -46,7 +46,7 @@ Once triggered, always performs, in this order:
 2. **Remove redundancies** — merge memories covering the same ground into one, keeping every distinct fact, dropping the repetition.
 3. **Report the resulting state** — current file count and average length, after 1-2. What the merge question depends on, not a courtesy update.
 4. **Ask whether to merge** — only now, armed with that count. Plain yes/no, no default: whether consolidation's still worth it once stale/redundant content is gone can go either way, which is exactly what this asks.
-5. **Merge, if yes** — consolidate into fewer, type-organized files (this project's `memory/` shape — one per category — unless specified otherwise).
+5. **Merge, if yes** — consolidate into fewer, type-organized files, never below 4: `user`, `feedback`, `project`, `reference` — the official memory types this project's own `memory/` shape already follows. That floor is respected, not a default to override.
 
 ## Shared process (both operations)
 

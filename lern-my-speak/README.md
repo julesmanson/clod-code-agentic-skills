@@ -43,6 +43,7 @@ The glossary — kept short specifically so it's easy to hand-edit, in [`SKILL.m
 - **prolly** — probably
 - **splain** — explain
 - **stinking** — thinking
+- **going subnuclear / subatomic** — spawn a subagent for a particular task
 - **thot** — thought
 - **toll** — told
 - **trannie / trans** — transfer or transparent depending on context

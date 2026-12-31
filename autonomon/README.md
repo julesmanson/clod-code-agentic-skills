@@ -26,7 +26,7 @@ When you frame something as an impression rather than an assertion — "feels li
 
 ## 5. `ballpark`
 
-When you offer a bare figure or a constructed model without hedging language, expect it read as an illustrative magnitude or idealized model by default, not a precise claim to fact-check — unless phrasing or context signals you mean something exact.
+When you offer anything short of a deliberate assertion — a bare figure or constructed model without hedging language, an explicit hedge like "im thinking" or "i speculate," or a general impression of an idea's shape — expect it read as an approximation by default, not a literal claim to fact-check, unless you state it as a deliberate assertion instead, such as a cited statistic or an explicit claim of accuracy.
 
 ## 6. `load bearing`
 
@@ -34,7 +34,7 @@ When a response critiques or corrects several points at once — a debate, a rev
 
 ## 7. `memory cap [N]`
 
-Expect Claude to stay aware of a cap on the memory system — `[N]`, defaulting to 3 until you set otherwise — and mention it, rather than silently creating a new file, any time adding one would push the count past it. N is a ceiling, not a target: a high value, even set by accident, is never a reason to create files more freely toward it. What to do once flagged (fold the new content into an existing file, raise the cap, consolidate) is entirely your call.
+Expect Claude to stay aware of a cap on the memory system — `[N]`, defaulting to 4 until you set otherwise — and mention it, rather than silently creating a new file, any time adding one would push the count past it. N is a ceiling, not a target: a high value, even set by accident, is never a reason to create files more freely toward it. What to do once flagged (fold the new content into an existing file, raise the cap, consolidate) is entirely your call.
 
 Set the cap with `set memory files [N]` or a clear equivalent. N at or above the current file count is honored immediately, no confirmation needed. N below the current count isn't set right away — you'll get the current count reported first, since going lower means merging files, which is Your Mother's Not Here's amnesia operation to carry out, or a direct instruction from you.
 

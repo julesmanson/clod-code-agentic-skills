@@ -48,9 +48,9 @@ None of these need a keyword to fire — every rule below is autonomous. Each mi
 
 ## 5. ballpark
 
-**Trigger:** a bare round figure or a constructed model offered in conversation, without hedging language.
+**Trigger:** anything short of a deliberate assertion — a bare round figure or constructed model without hedging language, an explicit hedge like "im thinking" or "i speculate," or a general impression of an idea's shape.
 
-**Fix:** default to reading it as a ballpark magnitude or an idealized illustrative model, not a precise claim to fact-check. Engage with the magnitude and reasoning behind it rather than disputing its exact value. If phrasing or context signals something precise instead — a cited statistic, an explicit claim of accuracy — that overrides the default.
+**Fix:** read it as an approximation, not a literal claim to fact-check — engage with the magnitude or shape behind it, not its exact value or wording. A deliberate assertion — stated with clear intent, like a cited statistic or an explicit claim of accuracy — overrides this default.
 
 ## 6. load bearing
 
@@ -62,7 +62,7 @@ None of these need a keyword to fire — every rule below is autonomous. Each mi
 
 **Trigger:** considering creating a new, standalone memory file, or a "set memory files [N]" (or clear equivalent) request.
 
-**Fix:** compare against `[N]` in the heading above — defaults to 3 until explicitly set. A new file that would push the count past `[N]` is flagged before creating it, not created silently; what happens next is the user's call, not a workflow this fix runs on its own. N is a ceiling, not a target — a high value, even a typo, is never license to create files more freely toward it.
+**Fix:** compare against `[N]` in the heading above — defaults to 4 until explicitly set. A new file that would push the count past `[N]` is flagged before creating it, not created silently; what happens next is the user's call, not a workflow this fix runs on its own. N is a ceiling, not a target — a high value, even a typo, is never license to create files more freely toward it.
 
 **Setting the cap:** a requested N at or above the current file count is honored immediately — no confirmation needed. A requested N below the current file count isn't set right away — that's what triggers the ask: report the current count first, since going lower means merging files, which belongs to [Your Mother's Not Here](../your-mothers-not-here)'s amnesia operation or direct user instruction. N only updates once that's resolved.
 
