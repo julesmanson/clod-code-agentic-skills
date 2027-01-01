@@ -1,3 +1,5 @@
+<img src="./clod-checklist.svg" width="560" height="400" alt="Clod, the blocky orange-headed cartoon character, grading a report with a red pen, most lines getting a plain checkmark, one rare line circled with a scribbled flick as a standout.">
+
 # Evaluate Me ver 1.0.0
 
 **Objective Self-Assessment** - [back to Clod Code Agentic Skills](../README.md)

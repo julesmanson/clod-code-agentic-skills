@@ -1,0 +1,32 @@
+<svg viewBox="-63 -50 336 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clod, the blocky orange-headed cartoon character, grading a report with a red pen, most lines getting a plain checkmark, one rare line circled with a scribbled flick as a standout">
+  <!-- everything shifted together so the combined Clod+paper bounding box (x=4 to x=260.37) centers within the canvas (center x=105) -->
+  <g transform="translate(-27.185,0)">
+    <!-- head/body -->
+    <rect x="34" y="15" width="140" height="110" rx="20" fill="#e8792e" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="34" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="134" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="66" y="53" width="16" height="16" fill="#1b1b1b"/>
+    <rect x="126" y="53" width="16" height="16" fill="#1b1b1b"/>
+
+    <!-- left arm, holding the report flat -->
+    <rect x="4" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+
+    <!-- report page: width +10%, slid right so Clod's hand grips its left edge, then another 15% of its own width further right -->
+    <rect x="196.57" y="45" width="63.8" height="80" rx="3" fill="#ffffff" stroke="#1b1b1b" stroke-width="2.5"/>
+    <text text-anchor="middle" x="228.47" y="62" font-size="8.5" font-weight="bold" font-family="monospace" fill="#1b1b1b">Evaluate Me</text>
+    <text text-anchor="middle" x="225.28" y="77.31" font-size="8.5" font-family="monospace" fill="#1b1b1b">verified</text>
+    <path d="M248.57 73.31 L250.57 76.31 L253.57 70.31" fill="none" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text text-anchor="middle" x="225.28" y="89.32" font-size="8.5" font-family="monospace" fill="#1b1b1b">observed</text>
+    <path d="M248.57 85.32 L250.57 88.32 L253.57 82.32" fill="none" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- the rare standout line, circled instead of just checked -->
+    <text text-anchor="middle" x="225.28" y="101.33" font-size="8.5" font-family="monospace" fill="#1b1b1b">disputed</text>
+    <ellipse cx="225.57" cy="99.33" rx="22.1" ry="6.89" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+    <text text-anchor="middle" x="225.28" y="113.33" font-size="8.5" font-family="monospace" fill="#1b1b1b">confirmed</text>
+    <path d="M248.57 109.33 L250.57 112.33 L253.57 106.33" fill="none" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- right arm/hand, rotated -20 deg from its original 20 deg -->
+    <rect x="174" y="70" width="26" height="22" rx="7" fill="#e8792e" stroke="#1b1b1b" stroke-width="3" transform="rotate(-20 187 81)"/>
+    <!-- tail pivots on the ellipse touch point (215.07,105.39), rotated 5deg cw off true tangent so it reads as a flick instead of hugging the curve -->
+    <line x1="198.8" y1="102.65" x2="215.07" y2="105.39" stroke="#c0392b" stroke-width="1" stroke-linecap="round"/>
+  </g>
+</svg>
