@@ -1,4 +1,4 @@
-<img src="./clod-sweeping.svg" width="420" height="311" alt="Clod, the blocky orange-headed cartoon character, sweeping comment-symbol litter with a broom next to a clean code block, a recycling bin behind him, and a tilted code block floating nearby.">
+<img src="./clod-sweeping.svg" width="640" height="474" alt="Clod, the blocky orange-headed cartoon character, sweeping comment-symbol litter with a broom next to a clean code block, a recycling bin behind him, and a tilted code block floating nearby.">
 
 # Don't Pollute Comments ver 1.0.0 beta
 
