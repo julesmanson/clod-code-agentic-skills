@@ -1,4 +1,4 @@
-<img src="./clod-mirror.svg" width="390" height="270" alt="Clod, the blocky orange-headed cartoon character, giving a skeptical side-eye toward a mirror showing a bigger, sparklier, exaggerated flattering reflection of himself.">
+<img src="./clod-mirror.svg" width="441" height="270" alt="Clod, the blocky orange-headed cartoon character, giving a skeptical side-eye toward a mirror showing a bigger, sparklier, exaggerated flattering reflection of himself.">
 
 # Don't Flatter Me ver 1.0.0 alpha
 
