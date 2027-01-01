@@ -1,0 +1,36 @@
+<svg viewBox="0 0 260 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clod, the blocky orange-headed cartoon character, giving a skeptical side-eye toward a mirror showing a bigger, sparklier, exaggerated flattering reflection of himself">
+  <!-- head/body -->
+  <rect x="14" y="15" width="140" height="110" rx="20" fill="#e8792e" stroke="#1b1b1b" stroke-width="4"/>
+
+  <!-- arms: unchanged -->
+  <rect x="-16" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="154" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- side-eye, both pupils shifted toward the mirror -->
+  <rect x="46" y="53" width="16" height="16" fill="none" stroke="#1b1b1b" stroke-width="2"/>
+  <circle cx="56" cy="61" r="4" fill="#1b1b1b"/>
+  <rect x="106" y="53" width="16" height="16" fill="none" stroke="#1b1b1b" stroke-width="2"/>
+  <circle cx="116" cy="61" r="4" fill="#1b1b1b"/>
+  <!-- flat, skeptical mouth -->
+  <line x1="62" y1="96" x2="108" y2="96" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- feet -->
+  <rect x="14" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="114" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- mirror frame -->
+  <rect x="196" y="20" width="58" height="140" rx="10" fill="#dce7ee" stroke="#1b1b1b" stroke-width="4"/>
+  <rect x="204" y="28" width="42" height="124" rx="4" fill="#eef7fb" stroke="#1b1b1b" stroke-width="2"/>
+
+  <!-- exaggerated flattering reflection: bigger, sparklier, same basic shape -->
+  <rect x="206" y="55" width="36" height="34" rx="8" fill="#ffb066" stroke="#1b1b1b" stroke-width="2.5"/>
+  <rect x="212" y="65" width="6" height="6" fill="#1b1b1b"/>
+  <rect x="228" y="65" width="6" height="6" fill="#1b1b1b"/>
+  <path d="M215 78 Q224 83 233 78" fill="none" stroke="#1b1b1b" stroke-width="2" stroke-linecap="round"/>
+  <rect x="206" y="91" width="15" height="8" rx="4" fill="#3776ab" stroke="#1b1b1b" stroke-width="2"/>
+  <rect x="227" y="91" width="15" height="8" rx="4" fill="#3776ab" stroke="#1b1b1b" stroke-width="2"/>
+  <!-- sparkles around the flattering reflection, three clean 4-point stars -->
+  <path d="M203,40 L204.5,44.5 L209,46 L204.5,47.5 L203,52 L201.5,47.5 L197,46 L201.5,44.5 Z" fill="#f2c94c" stroke="#1b1b1b" stroke-width="1"/>
+  <path d="M243,89 L244.5,93.5 L249,95 L244.5,96.5 L243,101 L241.5,96.5 L237,95 L241.5,93.5 Z" fill="#f2c94c" stroke="#1b1b1b" stroke-width="1"/>
+  <path d="M246,33 L247.3,36.2 L251,38 L247.3,39.8 L246,43 L244.7,39.8 L241,38 L244.7,36.2 Z" fill="#f2c94c" stroke="#1b1b1b" stroke-width="1"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clod, the blocky orange-headed cartoon character, walking confidently with eyes peacefully closed, a drooping old-fashioned nightcap with a pom-pom hanging off the top-left corner of his head, even footprints trailing behind him in a straight line">
+  <!-- trailing footprints, fading further back -->
+  <g fill="#3776ab" opacity="0.25">
+    <ellipse cx="40" cy="146" rx="9" ry="5"/>
+    <ellipse cx="62" cy="146" rx="9" ry="5"/>
+  </g>
+  <g fill="#3776ab" opacity="0.45">
+    <ellipse cx="78" cy="146" rx="9" ry="5"/>
+    <ellipse cx="100" cy="146" rx="9" ry="5"/>
+  </g>
+  <g fill="#3776ab" opacity="0.7">
+    <ellipse cx="116" cy="146" rx="9" ry="5"/>
+    <ellipse cx="138" cy="146" rx="9" ry="5"/>
+  </g>
+
+  <!-- head/body, shifted right -->
+  <rect x="146" y="15" width="140" height="110" rx="20" fill="#e8792e" stroke="#1b1b1b" stroke-width="4"/>
+
+  <!-- old-fashioned nightcap, folded close against the side of his head, drawn before the arms so the arm overlaps it naturally -->
+  <path d="M160 9 Q140 5 135 25 Q130 45 138 60 Q145 50 148 35 Q150 20 183 12 Z" fill="#ffffff" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="155" y="7" width="32" height="9" rx="4" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+  <circle cx="138" cy="60" r="7" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+
+  <!-- arms: unchanged, relaxed at sides -->
+  <rect x="116" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="286" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- closed, peaceful eyes: simple downward arcs instead of squares -->
+  <path d="M178 61 Q186 66 194 61" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 61 Q246 66 254 61" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- feet, offset to suggest mid-stride -->
+  <rect x="138" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="256" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+</svg>

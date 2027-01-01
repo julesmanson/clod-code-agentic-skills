@@ -1,3 +1,5 @@
+<img src="./clod-mirror.svg" width="390" height="270" alt="Clod, the blocky orange-headed cartoon character, giving a skeptical side-eye toward a mirror showing a bigger, sparklier, exaggerated flattering reflection of himself.">
+
 # Don't Flatter Me ver 1.0.0 alpha
 
 **Caution:** untested — hasn't been run through any real validation yet. Low stakes either way, since nothing here touches a file or takes an irreversible action, but worth knowing before treating it as a settled standard.

@@ -1,3 +1,5 @@
+<img src="./clod-sleepwalk.svg" width="400" height="200" alt="Clod, the blocky orange-headed cartoon character, walking confidently with his eyes peacefully closed, even footprints trailing behind him in a straight line.">
+
 # Autonomon ver 0.11.0 beta
 
 **11 autonomous skills** — [← back to Clod Code Agentic Skills](../README.md)

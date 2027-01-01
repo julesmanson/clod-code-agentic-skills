@@ -1,3 +1,5 @@
+<img src="./clod-rowboat.svg" width="390" height="300" alt="Clod, the blocky orange-headed cartoon character, sitting centered on top of a small wooden boat with a paddle, on calm water.">
+
 # Flexflow ver 1.0.0 beta
 
 Relations based instructions for building SVG flowchart diagrams — [← back to Clod Code Agentic Skills](../README.md)
