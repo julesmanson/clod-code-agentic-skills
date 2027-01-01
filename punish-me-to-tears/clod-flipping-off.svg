@@ -1,0 +1,25 @@
+<svg viewBox="0 0 208 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A blocky orange-headed cartoon character with one squinted eye, one cocked eyebrow, a lopsided smug smirk, and the left arm raised with a single finger extended upward">
+  <!-- head -->
+  <rect x="34" y="15" width="140" height="110" rx="20" fill="#e8792e" stroke="#1b1b1b" stroke-width="4"/>
+
+  <!-- left arm: raised hand with single finger (character's own right hand, facing the viewer) -->
+  <rect x="4" y="79" width="30" height="22" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="13" y="50" width="12" height="32" rx="4" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- right arm: unchanged -->
+  <rect x="174" y="79" width="30" height="30" rx="8" fill="#e8792e" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- left eye: squinted flat rect, half-lidded/unimpressed (from option 1) -->
+  <rect x="66" y="58" width="16" height="7" fill="#1b1b1b"/>
+  <!-- right eye: normal square, wide open for contrast against the squint -->
+  <rect x="126" y="53" width="16" height="16" fill="#1b1b1b"/>
+  <!-- cocked eyebrow over the open eye -->
+  <path d="M122 44 L145 48" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- lopsided smug smirk -->
+  <path d="M76 94 Q104 100 134 86" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- feet -->
+  <rect x="34" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+  <rect x="134" y="129" width="40" height="22" rx="10" fill="#3776ab" stroke="#1b1b1b" stroke-width="3"/>
+</svg>

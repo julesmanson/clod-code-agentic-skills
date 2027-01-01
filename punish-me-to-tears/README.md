@@ -1,3 +1,5 @@
+<img src="./clod-flipping-off.svg" width="260" height="200" alt="Clod, the blocky orange-headed cartoon character, with one eye squinted, one eyebrow cocked in a smug look, a lopsided smirk, and his right hand raised with a single finger extended.">
+
 # Punish Me To Tears ver 1.0.0 alpha
 
 **Caution:** untested — hasn't been run through any real validation yet. Low stakes either way, since nothing here touches a file or takes an irreversible action, but worth knowing before treating it as a settled standard.
