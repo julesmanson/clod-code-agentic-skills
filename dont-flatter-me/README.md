@@ -35,6 +35,7 @@ Not a general-purpose fact-checker, and not a replacement for [Evaluate Me](../e
 
 - [Evaluate Me](../evaluate-me) — the full, structured self-assessment this calibration rule also applies inside.
 - [Adjudicate Me](../adjudicate-me) — shares the same "honesty over comfort" principle, applied to a different target (public content risk, not self-assessment).
+- [Punish Me To Tears](../punish-me-to-tears) — a tone skill, not an accuracy one; this skill's calibration rules still apply underneath whatever voice that one puts on top.
 
 ## Disclaimer
 

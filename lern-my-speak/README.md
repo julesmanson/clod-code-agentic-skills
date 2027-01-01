@@ -58,6 +58,7 @@ Add, remove, or redefine entries to match your own. There's no live "define X as
 
 - [Autonomon](../autonomon) — the other skill here that shapes ongoing AI behavior rather than a one-shot action, in the opposite direction: autonomon is always-on with no keyword at all and shapes the assistant's own output, this one needs one explicit trigger per session and shapes how your input gets read.
 - [Don't Pollute Comments](../dont-pollute-comments) — the other skill built explicitly as a starting template to hand-edit into your own house style, triggered by name as a deliberate courtesy rather than running autonomously.
+- [Punish Me To Tears](../punish-me-to-tears) — shares this skill's exact activation pattern (one trigger phrase, stays on for the rest of the session), but shapes the assistant's output tone instead of how your input gets read.
 
 ## Disclaimer
 

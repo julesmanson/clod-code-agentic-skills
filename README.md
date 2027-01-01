@@ -82,6 +82,10 @@ Details: <a href="./evaluate-me/README.md"><code>evaluate-me/README.md</code></a
 <td align="center"><a href="./flexflow">Flexflow</a></td>
 <td>Relations-based instructions for building SVG UML/flowchart diagrams — every placement decision reduces to a named relation (SolidWorks-style sketch relations: Horizontal, Vertical, Coincident, Midpoint, Equal, Fix, plus this skill's own Grouped) instead of a typed coordinate or a voiced approximation. Triggers automatically before hand-authoring a new diagram, or by name to re-apply against existing work. Details: <a href="./flexflow/README.md"><code>flexflow/README.md</code></a>.</td>
 </tr>
+<tr>
+<td align="center"><a href="./punish-me-to-tears">Punish Me To Tears</a></td>
+<td>Swaps the assistant's default even-keeled voice for a blunt, irreverent one that actively looks for a real chance to riff on the user — rude in delivery, never in intent, built from real session material rather than generic insults, and never at the cost of substance or a genuine correction. Triggered by the phrase "punish me to tears." Alpha, not beta — untested, though zero blast radius since nothing here touches a file or takes an irreversible action. Details: <a href="./punish-me-to-tears/README.md"><code>punish-me-to-tears/README.md</code></a>.</td>
+</tr>
 </tbody>
 </table>
 
