@@ -2,7 +2,7 @@
 
 # Commit ver 0.7.0 beta
 
-**Caution:** a rare missed push has occurred across real use. Mitigated by the closing verdict below — Failed, Commit, or Commit and push to [repo] — making a miss exceedingly unlikely to occur unnoticed.
+**Caution:** a rare missed push has occurred across real use. Mitigated by the closing verdict below — Failed, Commit, or Commit and push to [repo] — making a miss exceedingly unlikely to occur unnoticed. Secret-scanning only works on readable text, too — a binary file (compiled output, a keystore) can't be scanned for an embedded credential the same way.
 
 **Commit and Push** — [← back to Clod Code Agentic Skills](../README.md)
 
@@ -15,7 +15,8 @@ Every way this skill can be invoked, and what happens for each:
 | You type | What happens |
 | --- | --- |
 | `commit` — repo exists | Reviews the repository, stages only relevant files, checks for secrets and stray files, drafts the message (subject and body both), creates the commit, and pushes it — setting up tracking with `-u` if there's no upstream yet. Nothing to commit, or a rejected push, is reported instead of being forced through. |
-| `commit` — repo exists, no remote | You are asked for an existing remote URL to attach. |
+| `commit` — repo exists, no remote, or more than one with no tracked upstream | You are asked for a remote URL, or which one to use. |
+| `commit` — detached HEAD or mid-merge/rebase | Failed, with the reason — nothing gets staged. |
 | `commit` — no repo here | Cannot be executed — no git repository exists here, and this skill doesn't create one. |
 | Anything missing or ambiguous | You are asked to clarify rather than having it guessed. |
 
@@ -32,7 +33,8 @@ The only values supplied automatically when you leave them out. Ambiguous or mis
 | Value | Assumed if not given |
 | --- | --- |
 | Remote name | `origin` |
-| Branch to push | whichever branch is currently checked out (never switched on your behalf) |
+
+Branch to push isn't a value supplied when left out — it's always whichever branch is currently checked out, never switched on your behalf.
 
 ## Related skills
 
