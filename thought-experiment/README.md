@@ -35,13 +35,14 @@ Where it's honestly not better: pointed at a live diff, `/code-review` has more 
 
 To invoke it say either of the two phrases "thought experiment" or "thot exp" (shortened form) — naming the target along with a goal. It never runs without both an explicit ask and a clear target.
 
-Before a round starts, expect three onboarding questions asked together, once:
+Before a round starts, expect four onboarding questions asked together, once:
 
 - **Commit/push uncommitted changes first** — skipped if the working tree's already clean.
 - **Run `/code-review` first**, if the target is diff-shaped (uncommitted work, a branch, a PR) — skipped for a non-diff target, see ["Why not just `/code-review`?"](#why-not-just-code-review) above.
+- **How many rounds to allow** — 1 (this pass only), an integer (a cap), or open (no cap). A single clean pass is never enough on its own to call it done; re-verification keeps going until two passes in a row, each taking a different angle rather than repeating the same check, both come up clean — or the cap is hit, whichever comes first.
 - **Run a final pass with a fresh subagent** once this round reaches a clean state — always asked, regardless of target type.
 
-There's no fixed number of scenarios or passes, and nothing gets touched until you say so — findings are reported first, numbered, and fixing only starts once you answer yes. A one-time CRUD question then sets how much autonomy to apply fixes with, followed by a repeat audit until a pass turns up nothing new. A subagent final pass, if authorized at onboarding, runs once that's clean. Every run closes with one numbered summary matching the findings — see [`SKILL.md`](./SKILL.md) for the exact mechanics.
+There's no fixed number of scenarios, and nothing gets touched until you say so — findings are reported first, numbered, and fixing only starts once you answer yes. A one-time CRUD question then sets how much autonomy to apply fixes with, followed by a repeat audit per the rounds setting above. A subagent final pass, if authorized at onboarding, runs once that's clean. Every run closes with one numbered summary matching the findings, citing how many rounds actually ran — see [`SKILL.md`](./SKILL.md) for the exact mechanics.
 
 ## Related skills
 
