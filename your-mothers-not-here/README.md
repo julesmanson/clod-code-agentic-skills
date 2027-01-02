@@ -2,7 +2,7 @@
 
 # Your Mother's Not Here ver 1.1.0 beta
 
-# ⚠️ Read carefully before use — every action is a deletion
+**⚠️ Read carefully before use — nearly every action is a deletion.**
 
 **Claude-Generated Backroom File Cleanup** — [← back to Clod Code Agentic Skills](../README.md)
 
@@ -14,8 +14,10 @@ Grew from an actual cleanup pass on a long-running project: 40+ memory files con
 
 ## What backroom and amnesia do
 
-- **`backroom`** — files. Inventories everything first (transcripts, `.claude`'s backroom subfolders — `backups/`, `cache/`, `file-history/`, `ide/`, `sessions/`, `shell-snapshots/` — sandbox scratch, Playwright output), then asks once: delete all, delete partial (keep the N most recent/live, default last two), or keep all — one question, nothing clears without it. Sandbox drafts (`tmp/`, `scratch/`, similar) only count as candidates when named `temp`/`old`/`draft` and superseded, content-confirmed dead, never by filename alone. `GENERATED/` is never touched — deletion rights belong to the user alone, same as `memory/`.
-- **`amnesia`** — memory. Never unprompted; needs "amnesia" named explicitly, or a yes after backroom offers it. Removes stale content and redundancies once triggered (verified against the codebase, not assumed from age), reports the resulting file count and average length, then asks a plain yes/no on merging into fewer type-organized files, never below the 4 official memory types (`user`/`feedback`/`project`/`reference`) — informed by real numbers, not blind upfront.
+- **`backroom`** — files. Inventories transcripts, `.claude`'s own housekeeping folders, sandbox scratch, and Playwright output, then asks once: delete all, delete partial (keep the N most recent/live, default last two), or keep all — nothing clears without that answer. `GENERATED/` and `memory/` are never touched by this operation.
+- **`amnesia`** — memory. Never unprompted; needs "amnesia" named explicitly, or a yes after backroom offers it. Removes stale content and redundancies (verified against the codebase, not assumed from age), reports the resulting count, then asks a plain yes/no on merging — informed by real numbers, never below the 4 official memory types.
+
+See [`SKILL.md`](./SKILL.md) for the exact folder list and rules.
 
 ## Using it
 

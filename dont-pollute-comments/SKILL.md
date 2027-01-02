@@ -12,9 +12,7 @@ allowed-tools:
 
 # Don't Pollute Comments ver 1.0.0 beta
 
-**Trigger:** explicit only — the phrase "dont pollute comments," or a clear equivalent ask. Requires explicit invocation by deliberate design: unlike a rule baked silently into your own CLAUDE.md, a skill picked up from someone else's repo owes you the courtesy of being called out by name, so you always know when it's active rather than discovering it secondhand in your own diffs.
-
-These are one person's own standing rules, drawn from a real project's own governing doc and verified against that project's actual files rather than written fresh as generic advice for a general audience. Adopt them as given, or edit this file to match your own project's conventions — nothing here assumes you'll keep every line.
+**Trigger:** explicit only — the phrase "dont pollute comments," or a clear equivalent ask.
 
 ## Correcting a stale or inaccurate comment
 

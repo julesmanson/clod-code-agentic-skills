@@ -46,20 +46,7 @@ Every report works through up to ten areas, in this order — point 8 is conditi
 4. **Work ethic.** Discipline, follow-through, iteration, and behavior when work becomes tiring or difficult.
 5. **Consistency between principles and behavior.** Whether the values and standards you state appear in your actual decisions and actions.
 6. **Personality.** Communication style, humor, temper, warmth, patience, self-awareness, independence, and response to correction or praise. Includes highlighting humor and other social skills that help collaboration, and noting any defensiveness, dismissiveness, or other friction points.
-7. **Markers of higher intelligence.** Evidence of reasoning quality rather than status, vocabulary, or confidence. This includes:
-
-    - **Novel problem solving:** forming a useful approach when no memorized procedure is available.
-    - **Abstraction:** identifying the underlying structure of a problem instead of reacting only to surface details.
-    - **Transfer:** applying a principle learned in one context to a new context without forcing a superficial analogy.
-    - **Fluid reasoning:** comparing possibilities, updating beliefs, and drawing valid conclusions from incomplete information.
-    - **Counterfactual reasoning:** anticipating what would change if an assumption, constraint, or input changed.
-    - **Prediction and mental modeling:** anticipating another party's, including the assistant's, likely reasoning, errors, or next move.
-    - **Metacognition:** recognizing the limits of your knowledge, noticing reasoning errors, and choosing an appropriate way to verify them.
-    - **Cross-domain synthesis:** combining ideas from different fields to produce a more accurate or useful model of the problem.
-    - **Compression and explanation:** reducing a complex issue to a clear model without dropping details that control the outcome.
-    - **Pattern speed and learning:** recognizing meaningful patterns, incorporating correction, and improving the next attempt.
-
-   You should expect this section to rely on concrete evidence rather than fast replies, technical vocabulary, confidence, verbosity, or agreement with the assistant. When the available material is too thin, the report will identify that limitation instead of guessing, and may ask you for a specific example. This section is not an IQ score.
+7. **Markers of higher intelligence.** Ten specific reasoning-quality signals — novel problem solving, abstraction, transfer, and seven others; see [`SKILL.md`](./SKILL.md) for the full list — weighed only against concrete evidence in the session, never fast replies, confident vocabulary, or verbosity. Not an IQ score.
 8. **Masterclass or Distinction.** A flag given only when something in the session actually earns it, never a default or participation flag. Masterclass means clear mastery of a specific moment, decision, or piece of reasoning; Distinction means that same mastery plus a point most people would miss — the rarer, higher bar of the two.
 9. **Points that need improvement.** Person-scoped, forward-looking behavioral or judgment patterns synthesized from points 1-7.
 10. **Overall tier.** A holistic synthesis across all nine points above, not a computed average or a formula-driven score. You get one label from a small qualitative scale - Developing, Competent, Strong, or Exceptional - plus a sentence naming which point or two most drove the call.
@@ -74,12 +61,7 @@ Because this skill may be used by children, a register landing on the younger en
 
 ## Report format
 
-The complete evaluation arrives as one visually distinct block — a Markdown blockquote — so headings, bold text, and bullets render normally instead of showing as raw markup. Each numbered review point stays together with its supporting text. It contains:
-
-1. A heading naming what this is (e.g. `# Evaluate Me Report`)
-2. Up to ten review areas, in order (point 8 appears only when earned)
-3. The communication-register note
-4. The final `evaluate me` attribution
+The complete evaluation arrives as one visually distinct Markdown blockquote, in a fixed order — heading, the review points, the communication-register note, then the closing `evaluate me` attribution — see [`SKILL.md`](./SKILL.md) for the exact format.
 
 ## Known limitations
 

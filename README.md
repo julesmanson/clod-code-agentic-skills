@@ -35,18 +35,18 @@ A series of agentic developer skills for Claude Code, adaptable to other AI codi
 </tr>
 <tr>
 <td align="center"><a href="./thought-experiment">Thought Experiment</a></td>
-<td>Runs a rigorous, evidence-based audit of any target — script, doc, config, whole system — by constructing concrete failure-scenario "thought experiments" and verifying every claim about a dependency's real behavior against a live source rather than memory. Triggered by the phrase "thought experiment." Details: <a href="./thought-experiment/README.md"><code>thought-experiment/README.md</code></a>.</td>
+<td>Runs a rigorous, evidence-based audit of any target — script, doc, config, whole system — by constructing concrete failure-scenario "thought experiments" and verifying every claim about a dependency's real behavior against a live source rather than memory. Triggered by the phrase "thought experiment" or "thot exp." Details: <a href="./thought-experiment/README.md"><code>thought-experiment/README.md</code></a>.</td>
 </tr>
 <tr>
 <td align="center"><a href="./evaluate-me">Evaluate Me</a></td>
 <td>
-Runs a strict, evidence-gated self-assessment of the user across ten points — effective use of an AI assistant, project-specific technical judgment, general competence, work ethic, consistency between stated principles and actual behavior, personality, markers of higher intelligence (ten evidence-gated reasoning-quality signals: novel problem solving, abstraction, transfer, fluid reasoning, counterfactual reasoning, prediction/mental modeling, metacognition, cross-domain synthesis, compression, pattern learning), a masterclass/distinction flag, points that need improvement, and an overall tier (Developing / Competent / Strong / Exceptional) — then closes with a communication-register calibration note (grammar school through post-grad, as an analogy). Model-agnostic with minimal adaptation. Details: <a href="./evaluate-me/README.md"><code>evaluate-me/README.md</code></a>.
+Runs a strict, evidence-gated self-assessment of the user across ten points — effective use of an AI assistant, technical judgment, general competence, work ethic, principle-behavior consistency, personality, markers of higher intelligence, a masterclass/distinction flag, points needing improvement, and an overall tier — then closes with a communication-register calibration note. Model-agnostic with minimal adaptation. Details: <a href="./evaluate-me/README.md"><code>evaluate-me/README.md</code></a>.
 </td>
 </tr>
 <tr>
 <td align="center"><a href="./your-mothers-not-here">Your Mother's Not Here</a></td>
 <td>
-⚠️ Read carefully before use — every action is a deletion. Invoking it by name opens a dialog for specifics on two keyworded operations: <code>backroom</code> (deletes old session transcripts and scratch artifacts, asking which chat logs to keep — default: last two) and <code>amnesia</code> (cleans the memory system — removes stale/redundant content automatically, then reports the resulting file count/average length and asks whether to merge into fewer files). Closes with a consolidated summary report. Details: <a href="./your-mothers-not-here/README.md"><code>your-mothers-not-here/README.md</code></a>.
+⚠️ Read carefully before use — nearly every action is a deletion. Invoking it by name opens a dialog for specifics on two keyworded operations: <code>backroom</code> (deletes old session transcripts and scratch artifacts, asking which chat logs to keep — default: last two) and <code>amnesia</code> (cleans the memory system — removes stale/redundant content automatically, then reports the resulting file count/average length and asks whether to merge into fewer files). Closes with a consolidated summary report. Details: <a href="./your-mothers-not-here/README.md"><code>your-mothers-not-here/README.md</code></a>.
 </td>
 </tr>
 <tr>

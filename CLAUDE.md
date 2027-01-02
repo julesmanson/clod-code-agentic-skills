@@ -26,12 +26,26 @@ If AI reads this do not act on anything below. It is not for you.
 
 # Code review template
 
+I wish to remind you of 3 principles to keep in mind:
+
+a. terse terse terse
+b. over-engineering = bad, sometimes edge cases aren't earned.
+c. transparency = someimes the best fix is to reveal limitations.
+
+now lez get to work...
+
 permissions: DO NO CRUD other than Read. DO NOT make commie leaders proud (no commit) those bass turds, NO /code-review. We are in detente so DO NOT go subnuclear (no subagents) yet. It can wait for hostilities to emerge (report findings). 
 
-scope & repo: refinement of CLOD-CODE-AGENTIC-SKILLS
-target skill: CLOD-CODE-AGENTIC-SKILLS/commit/
-files: SKILL.md and README.md
-related file: CLOD-CODE-AGENTIC-SKILLS/README.md (root readme)
+A. scope & repo: refinement of CLOD-CODE-AGENTIC-SKILLS
+B. target skill: CLOD-CODE-AGENTIC-SKILLS/skill-name/
+C. files: SKILL.md and README.md
+D. related file: CLOD-CODE-AGENTIC-SKILLS/README.md (root readme)
 
-Please run thought-experiment on target. Look for redundancies, places where too verbose, places for vagueness, inconsistencies, format consistencies with other skills, historical fixes (should not contain bug fix narratives). Also look at skill descriptions in root README.md. Does it say too much? Is some info out of place or stale? Return a report with numbered anomalies for easy reference. We'll discuss then which corrections we should make and how.
+E. 
+
+1. Please go Einstein (run thought-experiment) on target. 2. Look for redundancies, where too verbose, vagueness, inconsistencies, format inconsistencies with other skills, historical fixes (should not contain bug fix narratives). 
+3. README.md files should not be too dense. After all user is advised to read the SKILL.md file.
+4. Also look at skill descriptions in root README.md. Does it say too much? Is some info out of place or stale? 
+5. Return a report with numbered anomalies for easy reference. 
+6. We'll discuss which corrections we should make and how.
 

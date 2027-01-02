@@ -32,7 +32,7 @@ Never rewrite someone else's existing comment wholesale just because part of it 
 
 A comment block should read structurally the same as prose on an article page: paragraphs separated by a blank line, each one flowing left-to-right and wrapping naturally, nothing indented, nothing manually broken mid-sentence. That picture covers most of what follows.
 
-Before anything language-specific, nine rules apply everywhere:
+Before anything language-specific, these rules apply everywhere:
 
 - Content is current-state facts and usage contract only — never debugging narrative or a cross-reference that means nothing without a sibling file open.
 - Don't comment the obvious. If a name or structure already makes something clear, restating it is noise, not documentation — most well-named code needs nothing said about it at all. A comment earns its place with a non-obvious why, not a translation of what's already readable.

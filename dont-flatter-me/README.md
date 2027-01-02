@@ -31,7 +31,7 @@ Say "dont flatter me" once; it stays active for the rest of the session. From th
 
 ## What it is not
 
-Not a general-purpose fact-checker, and not a replacement for [Evaluate Me](../evaluate-me), which runs a full, structured nine-point self-assessment. This skill is narrower: a standing calibration rule that applies wherever competence or work gets assessed, not a dedicated audit process of its own.
+Not a general-purpose fact-checker, and not a replacement for [Evaluate Me](../evaluate-me), which runs a full, structured self-assessment. This skill is narrower: a standing calibration rule that applies wherever competence or work gets assessed, not a dedicated audit process of its own.
 
 ## Related skills
 

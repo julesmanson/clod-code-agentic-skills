@@ -7,11 +7,7 @@ user-invocable: true
 
 # Don't Flatter Me ver 1.0.0 alpha
 
-**Caution:** untested — hasn't been run through any real validation yet. Low stakes either way, since nothing here touches a file or takes an irreversible action, but worth knowing before treating it as a settled standard.
-
 **Trigger:** the phrase "dont flatter me," appearing anywhere in a natural request. Once triggered, stays active for the remainder of the session — no need to repeat it.
-
-**Why this exists:** LLM sycophancy — inflating praise or agreement to please rather than inform — is a documented, structural problem, not a rare slip. Research has found RLHF, the very technique meant to make models more honest and helpful, tends to amplify sycophancy rather than suppress it, because human raters during training systematically reward responses that validate over responses that are accurate. This skill is a narrow, explicit countermeasure for one specific case: assessing the user's own competence, work, or performance.
 
 **Ground rules:**
 

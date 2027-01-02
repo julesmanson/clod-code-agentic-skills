@@ -14,7 +14,7 @@ allowed-tools:
 
 # Your Mother's Not Here ver 1.1.0 beta
 
-**⚠️ Warning and disclaimer — read this whole file before invoking.** Every action here is a deletion, or an unrecoverable memory edit. The specifics reflect one person's workflow, not a universal standard — amnesia's judgment calls (what's "stale," whether merging helps) get no default. Edit paths, defaults, and "safe to delete" to match your situation before trusting it with anything irreplaceable.
+**⚠️ Warning and disclaimer — read this whole file before invoking.** Nearly every action here is a deletion, or an unrecoverable memory edit. The specifics reflect one person's workflow, not a universal standard — amnesia's judgment calls (what's "stale," whether merging helps) get no default. Edit paths, defaults, and "safe to delete" to match your situation before trusting it with anything irreplaceable.
 
 **Trigger:** explicit only — invoking by name ("your mother's not here," or "your mother isn't here"/"your mother is not here"), or describing backroom-file cleanup, opens a dialog for both: delete-all/partial/keep-all for **backroom**, whether to also run **amnesia**. Answer either or both in the call itself — name **amnesia** explicitly (e.g. "your mothers not here do amnesia too"), give backroom's answer, or both — to skip what's given; anything left open falls back to backroom's default (delete partial, keep last two) or gets asked plainly for amnesia, which has none. Never self-triggers on noticed clutter — only the keyword, or an explicit ask, starts it.
 

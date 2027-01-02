@@ -22,33 +22,7 @@ Once active, every term in the glossary gets read as its listed meaning, not gue
 
 ## Make it your own
 
-The glossary — kept short specifically so it's easy to hand-edit, in [`SKILL.md`](./SKILL.md) — is one person's real shorthand:
-
-- **birth / rebirth** — new session
-- **bish** — target, the thing being worked on or referred to (not the word it resembles) — "commie dis bish" = "commit this target"
-- **booldung** — bull excrement (not literally, something taken as not likely)
-- **calories** — tokens
-- **Clod / Gem / Cop / Korg / Chad** — Claude / Gemini / Copilot / Grok / ChatGPT
-- **commie** — commit (and push — always push too)
-- **da** — do
-- **dis / dat** — this / that
-- **fer** — for
-- **flock** — infers you know what
-- **flying flock** — infers frustration over subject or context
-- **gots** — got or have
-- **ino** — i know
-- **lemme ax** — let me ask
-- **lesbian / lez** — let's do
-- **prollem** — problem
-- **prolly** — probably
-- **splain** — explain
-- **stinking** — thinking
-- **going subnuclear / subatomic** — spawn a subagent for a particular task
-- **thot** — thought
-- **toll** — told
-- **trannie / trans** — transfer or transparent depending on context
-- **wid** — with
-- **wud** — what
+The glossary — kept short specifically so it's easy to hand-edit — is one person's real shorthand. See the full list in [`SKILL.md`](./SKILL.md#glossary) rather than duplicated here, so there's only one place it can ever go stale.
 
 Add, remove, or redefine entries to match your own. There's no live "define X as Y" mechanism mid-session — growing the list means opening the file and adding a line, the same way every other skill in this repo gets maintained.
 
