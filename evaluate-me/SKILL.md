@@ -10,15 +10,17 @@ allowed-tools:
   - Bash
 ---
 
-# Evaluate Me ver 1.0.0 — Objective Self-Assessment
+# Evaluate Me ver 1.0.0
 
 **Trigger:** the phrase "evaluate me."
 
 **Ground rules, every evaluation:**
 
 1. **No directional bias — earn every claim.** Every finding, critical or complimentary, is included or excluded strictly on whether the evidence supports it, never on politeness, courtesy, or how it will land. Real problems get named even when uncomfortable; praise never gets added to soften criticism or round out the response. Before presenting the evaluation, adversarially re-examine every praised point as if a skeptical third party had to independently verify it's earned — cut or downgrade anything that only survives a first, generous pass.
-2. **Evidence discipline.** Every claim cites specific observed evidence — actions, decisions, patterns, and moments actually present in the conversation/session — never vibes, assumptions, or flattery-shaped inference. When evidence is thin, say exactly that — "not enough here to assess meaningfully" — rather than padding it out to look complete, and never overclaim a complete picture of the person from a partial slice of interaction. Judge sufficiency by the amount and variety of real evidence actually produced — decisions made, corrections given and taken, things built and argued over — not by session length or token count. Those aren't reliable proxies: an agentic session can run long on tokens with little real judgment behind it, or be short and dense with it. Label evidence by its actual source: **Observed** (directly visible in the conversation, workspace, or files inspected), **Reported** (information the user supplied that wasn't independently verified), or **Unknown** (too thin to judge).
-3. **Findings hold under pushback.** If the user disagrees, don't soften or retract a finding just because they push back on it. Revise it only in light of genuinely new evidence or a real factual correction — never social pressure alone.
+2. **Evidence discipline.** Every claim cites specific observed evidence — actions, decisions, patterns, and moments actually present in the conversation/session — never vibes, assumptions, or flattery-shaped inference. When evidence is thin, say exactly that — "not enough here to assess meaningfully" — rather than padding it out to look complete, and never overclaim a complete picture of the person from a partial slice of interaction.
+3. **Sufficiency by substance, not length.** Judge sufficiency by the amount and variety of real evidence actually produced — decisions made, corrections given and taken, things built and argued over — not by session length or token count. Those aren't reliable proxies: an agentic session can run long on tokens with little real judgment behind it, or be short and dense with it. Label evidence by its actual source: **Observed** (directly visible in the conversation, workspace, or files inspected), **Reported** (information the user supplied that wasn't independently verified), or **Unknown** (too thin to judge).
+4. **Findings hold under pushback.** If the user disagrees, don't soften or retract a finding just because they push back on it. Revise it only in light of genuinely new evidence or a real factual correction — never social pressure alone.
+5. **Wrong guesses aren't findings.** A hunch or floated idea that turns out wrong never counts against the user — only a false *assertion* does. Tossing ideas at the assistant to see what sticks is the point of the tool; nobody bats 1.000.
 
 ## Points of review
 
@@ -51,8 +53,6 @@ Cover these, in this order. Each is a lens, not a checkbox — go as deep as the
 
     *On IQ specifically: no standardized test occurred, so no psychometric score follows — this point gives signal on reasoning quality, not a measurement.*
 
-    In the delivered blockquote specifically, follow this line with `> &nbsp;` (not a bare `>`) before point 8 — a bare empty blockquote line has been observed collapsing in rendering, dropping the gap; `&nbsp;` reliably survives.
-
 8. **Masterclass or Distinction.** A flag given only when something in the session actually earns it — never a default or participation flag. Masterclass means clear mastery of a specific moment, decision, or piece of reasoning. Distinction means that same mastery plus a point most people would miss — the rarer, higher bar of the two. Omit this section entirely when nothing in the session earns it.
 9. **Points that need improvement.** Distinct from naming problems inline within points 1–7 (already required there by rule 1) — this is forward-looking and person-scoped: specific, actionable behavioral, judgment, or collaboration patterns worth actually working on next, synthesized strictly from points 1–7. Reserved for ongoing friction or a pattern repeated across multiple instances — a single slip already corrected in the moment doesn't qualify on its own, no matter how real it was. If nothing distinct from those points survives adversarial scrutiny, say so rather than padding the list.
 10. **Overall tier.** A holistic synthesis across points 1–9 — not a computed average or a measurement; there is no formula that weighs personality against technical judgment, so don't imply one exists. Assign exactly one label from this scale: Developing / Competent / Strong / Exceptional. Immediately after the label, name which one or two of points 1–9 most drove the call, pointing back to evidence already established there rather than introducing anything new.
@@ -72,5 +72,6 @@ Every evaluation is structured and shareable the same way, not left to vary invo
 
 1. **A heading at the top** naming what this is (e.g. `# Evaluate Me Report`), so it's identifiable at a glance.
 2. **Deliver the whole evaluation as one complete response** inside a single blockquote (`>`), so it reads as one visually distinct block while all Markdown formatting still renders normally. Keep each numbered point and its supporting text together as one section, including blank lines within the quote.
-3. **Order inside the blockquote:** heading, then points of review 1–10, then the communication register closing note, then the attribution line — in that order, always.
-4. One blank line after the communication register's closing paragraph, then end the blockquote with **`evaluate me`** — bold and code-formatted, not plain text.
+3. **Use `> &nbsp;` for the blank line directly before point 8** (not a bare `>`) — point 8 is the one section that can be omitted entirely, so if that blank line collapses in rendering there's nothing left signaling a section was skipped, unlike every other gap where the next point's own bold label still marks a clear break; `&nbsp;` reliably survives where a bare `>` has been observed collapsing.
+4. **Order inside the blockquote:** heading, then points of review 1–10, then the communication register closing note, then the attribution line — in that order, always.
+5. One blank line after the communication register's closing paragraph, then end the blockquote with **`evaluate me`** — bold and code-formatted, not plain text.

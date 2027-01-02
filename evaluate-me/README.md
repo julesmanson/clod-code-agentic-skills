@@ -12,7 +12,7 @@ The skill is model-agnostic and can be adapted to other AI models or coding assi
 
 Repeated use compounds in two specific ways. Point 7 (Markers of higher intelligence) works as more than a compliment — when it cites a concrete instance of a reasoning move that actually worked, that's externally-validated proof a specific technique is available to you, which you can then deliberately reach for again in a different situation instead of waiting for it to happen by accident. And the effect of repeated evaluations isn't behavior redirection — if your overall direction is already sound, nothing here should point you somewhere new. It's convergence: each pass narrows the gap between where you are and a goal that was never moving, so the corrections should get smaller and less frequent the more this gets used, not pile up into an ever-growing list.
 
-A few other effects worth naming. The Observed/Reported/Unknown evidence labeling is itself a transferable habit — running your own work through that same three-way split, even outside a formal evaluation, is a useful self-audit reflex on its own. The fixed nine-point structure, repeated the same way every time, also makes change visible across sessions rather than each evaluation existing in isolation — a point that was Unknown becomes Observed, or a pattern flagged once stops recurring. And because point 8 is explicitly gated to require an ongoing or repeated pattern rather than a single already-corrected slip, it protects against overreacting to one rough day as if it were a standing weakness.
+A few other effects worth naming. The Observed/Reported/Unknown evidence labeling is itself a transferable habit — running your own work through that same three-way split, even outside a formal evaluation, is a useful self-audit reflex on its own. The fixed ten-point structure, repeated the same way every time, also makes change visible across sessions rather than each evaluation existing in isolation — a point that was Unknown becomes Observed, or a pattern flagged once stops recurring. And because point 8 is explicitly gated to require an ongoing or repeated pattern rather than a single already-corrected slip, it protects against overreacting to one rough day as if it were a standing weakness.
 
 ## How to use it
 
@@ -26,6 +26,8 @@ You can also provide context that is not visible in the current session. The rep
 
 The report is direct. It names strengths only when the available evidence supports them, and it names weaknesses without softening them merely to be pleasant. It also says when there is not enough evidence to judge something.
 
+A guess or floated idea that turns out wrong is never treated as a finding against you — only a false assertion is. Testing ideas against the assistant to see what sticks is expected, not penalized.
+
 The report distinguishes among:
 
 - **Observed:** directly visible in the conversation, workspace, or files that were inspected.
@@ -36,15 +38,15 @@ A short, evidence-light session is judged as exactly that, not stretched into mo
 
 ## What the report covers
 
-Every report considers these ten areas, in this order:
+Every report works through up to ten areas, in this order — point 8 is conditional and can be absent, see its own description below:
 
-1. **Effective use of an AI assistant** - how clearly you communicate, delegate, review, correct, and push back.
-2. **Project-specific technical judgment** - architecture, design choices, verification, error handling, risk, and governing rules.
-3. **General competence** - what technical skill and judgment can reasonably be inferred beyond one narrow task.
-4. **Work ethic** - discipline, follow-through, iteration, and behavior when work becomes tiring or difficult.
-5. **Consistency between principles and behavior** - whether the values and standards you state appear in your actual decisions and actions.
-6. **Personality** - communication style, humor, temper, warmth, patience, self-awareness, independence, and response to correction or praise. Includes highlighting humor and other social skills that help collaboration, and noting any defensiveness, dismissiveness, or other friction points.
-7. **Markers of higher intelligence** - evidence of reasoning quality rather than status, vocabulary, or confidence. This includes:
+1. **Effective use of an AI assistant.** How clearly you communicate, delegate, review, correct, and push back.
+2. **Project-specific technical judgment.** Architecture, design choices, verification, error handling, risk, and governing rules.
+3. **General competence.** What technical skill and judgment can reasonably be inferred beyond one narrow task.
+4. **Work ethic.** Discipline, follow-through, iteration, and behavior when work becomes tiring or difficult.
+5. **Consistency between principles and behavior.** Whether the values and standards you state appear in your actual decisions and actions.
+6. **Personality.** Communication style, humor, temper, warmth, patience, self-awareness, independence, and response to correction or praise. Includes highlighting humor and other social skills that help collaboration, and noting any defensiveness, dismissiveness, or other friction points.
+7. **Markers of higher intelligence.** Evidence of reasoning quality rather than status, vocabulary, or confidence. This includes:
 
     - **Novel problem solving:** forming a useful approach when no memorized procedure is available.
     - **Abstraction:** identifying the underlying structure of a problem instead of reacting only to surface details.
@@ -58,13 +60,13 @@ Every report considers these ten areas, in this order:
     - **Pattern speed and learning:** recognizing meaningful patterns, incorporating correction, and improving the next attempt.
 
    You should expect this section to rely on concrete evidence rather than fast replies, technical vocabulary, confidence, verbosity, or agreement with the assistant. When the available material is too thin, the report will identify that limitation instead of guessing, and may ask you for a specific example. This section is not an IQ score.
-8. **Masterclass or Distinction** - a flag given only when something in the session actually earns it, never a default or participation flag. Masterclass means clear mastery of a specific moment, decision, or piece of reasoning; Distinction means that same mastery plus a point most people would miss — the rarer, higher bar of the two.
-9. **Points that need improvement** - person-scoped, forward-looking behavioral or judgment patterns synthesized from points 1-7.
-10. **Overall tier** - a holistic synthesis across all nine points above, not a computed average or a formula-driven score. You get one label from a small qualitative scale - Developing, Competent, Strong, or Exceptional - plus a sentence naming which point or two most drove the call.
+8. **Masterclass or Distinction.** A flag given only when something in the session actually earns it, never a default or participation flag. Masterclass means clear mastery of a specific moment, decision, or piece of reasoning; Distinction means that same mastery plus a point most people would miss — the rarer, higher bar of the two.
+9. **Points that need improvement.** Person-scoped, forward-looking behavioral or judgment patterns synthesized from points 1-7.
+10. **Overall tier.** A holistic synthesis across all nine points above, not a computed average or a formula-driven score. You get one label from a small qualitative scale - Developing, Competent, Strong, or Exceptional - plus a sentence naming which point or two most drove the call.
 
 ## The communication register
 
-The report closes with a communication-register note: not a fresh test, but a direct read of the complexity you and the assistant were actually operating at across the session, using only evidence already established in the nine points above. It states which register the assistant is calibrated to write to you at, and names the specific evidence behind that call.
+The report closes with a communication-register note: not a fresh test, but a direct read of the complexity you and the assistant were actually operating at across the session, using only evidence already established in the ten points above. It states which register the assistant is calibrated to write to you at, and names the specific evidence behind that call.
 
 The scale runs from grammar school through post-grad. This is only an analogy for demonstrated complexity - not a claim about your actual schooling, credentials, or intelligence. A sharp child can demonstrate a high register, and a credentialed adult can write simply.
 
@@ -74,17 +76,16 @@ Because this skill may be used by children, a register landing on the younger en
 
 The complete evaluation arrives as one visually distinct block — a Markdown blockquote — so headings, bold text, and bullets render normally instead of showing as raw markup. Each numbered review point stays together with its supporting text. It contains:
 
-1. `# Evaluation`
-2. The ten review areas in order
+1. A heading naming what this is (e.g. `# Evaluate Me Report`)
+2. Up to ten review areas, in order (point 8 appears only when earned)
 3. The communication-register note
 4. The final `evaluate me` attribution
 
 ## Known limitations
 
-- Attribution of who raised a given point can blur across a long conversation, in either direction - a point you raised may get recast as a shortcoming rather than credited as your contribution, or a point the AI supplied may get credited to you as something you originated. Caught and corrected multiple times across roughly two months of personal use.
-- A general, exploratory idea offered in a casual register (a loose analogy, a first-pass guess) can get judged against the rigor bar of a formal technical claim, penalizing it for imprecision it was never claiming in the first place.
+- Attribution of who raised a given point can blur across a long conversation, in either direction - a point you raised may get recast as a shortcoming rather than credited as your contribution, or a point the AI supplied may get credited to you as something you originated. Caught and corrected multiple times across real use.
 
-Worth spot-checking any attribution or rigor judgment against the actual transcript rather than trusting it by default. This section reflects one person's roughly two months of observation, not a formal audit - treat it as a starting calibration, not an exhaustive list.
+Worth spot-checking any attribution call against the actual transcript rather than trusting it by default. This section reflects one person's ongoing observation, not a formal audit - treat it as a starting calibration, not an exhaustive list.
 
 ## What it is not
 

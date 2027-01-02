@@ -6,7 +6,13 @@ user-invocable: true
 allowed-tools:
   - Read
   - WebFetch
-  - Playwright MCP tools (for content WebFetch can't reliably render)
+  - mcp__playwright__browser_navigate
+  - mcp__playwright__browser_snapshot
+  - mcp__playwright__browser_find
+  - mcp__playwright__browser_click
+  - mcp__playwright__browser_tabs
+  - mcp__playwright__browser_press_key
+  - mcp__playwright__browser_evaluate
 ---
 
 # Adjudicate Me ver 1.2.0
@@ -17,21 +23,26 @@ allowed-tools:
 
 **Ground rules:**
 
-1. **Content is mandatory, not optional.** The trigger only runs once the content is actually attached — a link, a file, pasted text, or a screenshot. If the trigger arrives with none of those four, stop and ask for one before doing anything else; never adjudicate a paraphrase, a summary, or a vague description — judgment always works from the full content. What gets echoed back in the report differs by type: a **comment** is reflected back in full (short enough to cost nothing, and keeps the report self-contained). A **post or article** is reflected back by **title only** — still judged on the full text, just not reproduced at length in the report. A comment is traditionally a brief remark — its review stays scaled to that, never stretched to a post/article's length or section depth. For a link: always try WebFetch first, regardless of platform. A login wall, anti-bot block, or a result clearly shorter than the real content is a hard stop — switch to Playwright when available, or tell the user the fetch failed and ask for a direct paste.
-2. **Standing context.** The user is pursuing a mechanical engineering role in US aerospace/defense requiring a security clearance, and posts publicly under a name traceable back to them. The OPSEC tradeoff in that choice has already been considered and accepted by the user — don't re-raise it as a fresh warning.
-3. **Objective.** Tier 3 and Tier 5 share the same rulebook — SEAD 4's thirteen adjudicative guidelines — differing only in margin. Tier 5 applies zero-margin scrutiny to foreign entanglement, coercion/blackmail vulnerability, continuous-evaluation triggers, and handling of protected or export-controlled technical information (Guideline K, ITAR, EAR, CUI). Tier 1 runs on a lower bar: 5 CFR 731 Suitability. Every Red traces to a specific guideline.
-4. **Honesty over comfort.** Give the real read, not the comfortable one — don't soften a finding to spare feelings. Other readers' reactions (upvotes, replies, pile-on) are irrelevant to this skill's judgment; the only audiences that matter are a background-investigation adjudicator and a hiring panel.
-5. **Calibrate against real adjudication, not maximum paranoia.** Don't fail casual or satirical content for something an actual adjudicator would shrug off. The standard is genuine disqualification risk, not theoretical worst-case caution.
-6. **No attachment, no stop.** When "adjudicate me"/"ad me" arrives with none of rule 1's four content forms, skip the stop-and-ask default — check the active Playwright browser tab first (usually a YouTube comment), then the user's own active tab in their default browser if that isn't content-bearing. Only ask once both come up empty.
+1. **Standing context.** The user is pursuing a mechanical engineering role in US aerospace/defense requiring a security clearance, and posts publicly under a name traceable back to them. The OPSEC tradeoff in that choice has already been considered and accepted by the user — don't re-raise it as a fresh warning.
+2. **Objective.** Tier 3 and Tier 5 share the same rulebook — SEAD 4's thirteen adjudicative guidelines — differing only in margin. Tier 5 applies zero-margin scrutiny to foreign entanglement, coercion/blackmail vulnerability, continuous-evaluation triggers, and handling of protected or export-controlled technical information (Guideline K, ITAR, EAR, CUI). Tier 1 runs on a lower bar: 5 CFR 731 Suitability. Every Red traces to a specific guideline.
+3. **Honesty over comfort.** Give the real read, not the comfortable one — don't soften a finding to spare feelings. Other readers' reactions (upvotes, replies, pile-on) are irrelevant to this skill's judgment; the only audiences that matter are a background-investigation adjudicator and a hiring panel.
+4. **Calibrate against real adjudication, not maximum paranoia.** Don't fail casual or satirical content for something an actual adjudicator would shrug off. The standard is genuine disqualification risk, not theoretical worst-case caution.
+
+**Content intake:**
+
+1. **Mandatory, not optional.** The trigger only runs once the content is actually attached — a link, a file, pasted text, or a screenshot. If the trigger arrives with none of those four, stop and ask for one before doing anything else; never adjudicate a paraphrase, a summary, or a vague description — judgment always works from the full content.
+2. **Link fetch.** For the "link" form specifically: always try WebFetch first, regardless of platform. A login wall, anti-bot block, or a result clearly shorter than the real content is a hard stop — switch to Playwright when available, or tell the user the fetch failed and ask for a direct paste.
+3. **No attachment, no stop.** When "adjudicate me"/"ad me" arrives with none of the four content forms above, skip the stop-and-ask default — check the active Playwright browser tab first (usually a YouTube comment), then the user's own active tab in their default browser if that isn't content-bearing. Only ask once both come up empty.
+4. **Reflection scales to type.** What gets echoed back in the report differs by type: a **comment** is reflected back in full (short enough to cost nothing, and keeps the report self-contained). A **post or article** is reflected back by **title only** — still judged on the full text, just not reproduced at length in the report. A comment is traditionally a brief remark — its review stays scaled to that, never stretched to a post/article's length or section depth.
 
 **Process:**
 
-1. Display the content (ground rule 1). **Exchanges, optional:** when asked to also include comment exchanges with others, not just the main piece, select based on user instructions.
+1. Display the content (content intake, above). **Exchanges, optional:** when asked to also include comment exchanges with others, not just the main piece, select based on user instructions.
 2. Classify it as one of three types — **Casual/Satirical**, **Commentary/Opinion** (serious but non-technical — politics, career, industry topics), or **Technical/Professional** — then light-rate Tier 1, Tier 3, and Tier 5 separately as **Green**, **Yellow**, or **Red**:
    - **Green** — clean. Reported with a terse 1-line reason.
    - **Yellow** — not disqualifying, but notable enough to draw a question; survivable if handled honestly. Reported with what specifically draws it.
    - **Red** — the only real Fail, and traces to a specific guideline. Reported with exactly what creates the disqualification risk.
-   Tier 3 and Tier 5 share one light by default (ground rule 3) — Tier 5's zero-margin categories are the only place a Tier 3 yellow can become a Tier 5 red.
+   Tier 3 and Tier 5 share one light by default (ground rule 2) — Tier 5's zero-margin categories are the only place a Tier 3 yellow can become a Tier 5 red.
    For **Technical/Professional** content, watch for the single most common real trap for a seasoned ME: casual disclosure of proprietary details or failure modes while writing to win an argument — the everyday form the Guideline K/ITAR/EAR/CUI concern above actually takes, and the likeliest blind spot in otherwise-skilled technical writing.
 3. Answer directly, as two separate reads — step 2 is the floor (does this disqualify), this step is the ceiling (does this read as a skilled, well-adjusted, intelligent candidate):
    - **Adjudicator's likely impression** — the background-investigation lens: trustworthiness, judgment, stability, loyalty-relevant red flags.

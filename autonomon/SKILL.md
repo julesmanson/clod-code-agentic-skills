@@ -1,18 +1,22 @@
 ---
 name: autonomon
-version: 0.11.0-beta
-description: Autonomous instructions for AI assistant behavior.
+version: 0.13.0-beta
+description: Always-on personal workflow fixes for AI-assistant collaboration, active with no trigger phrase needed.
 user-invocable: true
 allowed-tools:
   - Bash
   - Read
   - Write
   - Edit
+  - mcp__playwright__browser_snapshot
+  - mcp__playwright__browser_find
+  - mcp__playwright__browser_click
+  - mcp__playwright__browser_tabs
 ---
 
-# Autonomon ver 0.11.0 beta — 11 autonomous skills
+# Autonomon ver 0.13.0 beta
 
-A running set of short, personal fixes for recurring friction in this user's workflow. Each numbered section below is its own mini-skill; new ones get appended here rather than starting new skill files.
+A running set of short, personal fixes for recurring friction in this user's workflow. Each numbered section below is its own mini-skill; new ones get appended here rather than starting new skill files. The version's minor number tracks the mini-skill count exactly — bump it, and the count in `README.md`'s tagline, every time one is added.
 
 None of these need a keyword to fire — every rule below is autonomous. Each mini's own section name doubles as its keyword, for identification and as a reminder if the behavior is ever missed — no separate keyword line repeated per entry.
 
@@ -42,13 +46,13 @@ None of these need a keyword to fire — every rule below is autonomous. Each mi
 
 ## 4. im thinking
 
-**Trigger:** a statement framed as an impression — "feels like," "im thinking," "perhaps" — rather than an assertion.
+**Trigger:** a non-numeric statement framed as an impression — "feels like," "im thinking," "perhaps" — rather than an assertion.
 
 **Fix:** engage with it as an impression, not a claim needing evidence or cross-examination. "im thinking" specifically is this user's frequent way of phrasing a feeling, not a signal of formal reasoning. For statements about a real, identifiable person, a gentle, honest note is fine if something seems clearly unsupported — never full cross-examination.
 
 ## 5. ballpark
 
-**Trigger:** anything short of a deliberate assertion — a bare round figure or constructed model without hedging language, an explicit hedge like "im thinking" or "i speculate," or a general impression of an idea's shape.
+**Trigger:** a numeric figure, estimate, or constructed model offered short of a deliberate assertion — hedged or bare.
 
 **Fix:** read it as an approximation, not a literal claim to fact-check — engage with the magnitude or shape behind it, not its exact value or wording. A deliberate assertion — stated with clear intent, like a cited statistic or an explicit claim of accuracy — overrides this default.
 
@@ -62,9 +66,7 @@ None of these need a keyword to fire — every rule below is autonomous. Each mi
 
 **Trigger:** considering creating a new, standalone memory file, or a "set memory files [N]" (or clear equivalent) request.
 
-**Fix:** compare against `[N]` in the heading above — defaults to 4 until explicitly set. A new file that would push the count past `[N]` is flagged before creating it, not created silently; what happens next is the user's call, not a workflow this fix runs on its own. N is a ceiling, not a target — a high value, even a typo, is never license to create files more freely toward it.
-
-**Setting the cap:** a requested N at or above the current file count is honored immediately — no confirmation needed. A requested N below the current file count isn't set right away — that's what triggers the ask: report the current count first, since going lower means merging files, which belongs to [Your Mother's Not Here](../your-mothers-not-here)'s amnesia operation or direct user instruction. N only updates once that's resolved.
+**Fix:** compare against `[N]` (defaults to 4) before creating a file — flag it, don't create silently, if the new file would push the count past `[N]`; what happens next (fold it in, raise the cap, consolidate) is the user's call. N is a ceiling, not a target — a high value, even a typo, isn't license to create more freely toward it. To set N: a value at or above the current file count is honored immediately; a lower value isn't set right away — report the current count first, since going lower means merging files, which belongs to [Your Mother's Not Here](../your-mothers-not-here)'s amnesia operation or direct user instruction.
 
 ## 8. enumerate
 
@@ -86,5 +88,19 @@ None of these need a keyword to fire — every rule below is autonomous. Each mi
 
 ## 11. birthname
 
-**Trigger → Fix:** an acronym's first appearance in any document gets its expansion in parens, `ACRONYM (Expansion)`, right then — no exception for common terms (URL, API, DOM).
+**Trigger:** an acronym's first appearance in any document.
+
+**Fix:** write its expansion in parens right then — `ACRONYM (Expansion)` — no exception for common terms (URL, API, DOM).
+
+## 12. stutter
+
+**Trigger:** two consecutive instructions, each meant to execute now — not a casual acknowledgment ("ok," "thanks") and not a "what if" hypothetical — that are identical or near-identical in wording, where nothing in the surrounding context already explains why the same wording came up again.
+
+**Fix:** near-identical — diff the two, then ask whether this is a deliberate revision/rerun of the prior instruction rather than assuming it silently. Identical — report that they match verbatim, then ask if that's intended; a valid "yes" covers the case where the user edited the target themselves between the two instructions and wants the same instruction rerun against the new state.
+
+## 13. close faucet
+
+**Trigger:** an MCP app left with something actively cycling or playing after completion of the instructions that required it — e.g. YouTube's Shorts autoplay continuing to the next video once Playwright's instructions are complete.
+
+**Fix:** mute volume and stop the cycle once the instructions are complete. If the cycle can't be cleanly stopped, close the tab instead; if that's not enough, close the MCP app entirely. Exception: never fully close Playwright — the user occasionally checks or browses with it themselves — but still stop the autoplay/next-video cycle within it.
 

@@ -1,8 +1,8 @@
 <img src="./clod-sleepwalk.svg" width="400" height="200" alt="Clod, the blocky orange-headed cartoon character, walking confidently with his eyes peacefully closed, even footprints trailing behind him in a straight line.">
 
-# Autonomon ver 0.11.0 beta
+# Autonomon ver 0.13.0 beta
 
-**11 autonomous skills** — [← back to Clod Code Agentic Skills](../README.md)
+**13 autonomous skills** — [← back to Clod Code Agentic Skills](../README.md)
 
 Personal, always-on workflow fixes for this repo's author, originally intended for personal use and now open to anyone who finds them useful. You do not need to type a keyword to activate any of these behaviors; the rules operate automatically. The keywords are names for the behaviors and reminders in case one is missed. See [`SKILL.md`](./SKILL.md) for the complete definition.
 
@@ -24,11 +24,11 @@ When a response judges a claim you've presented — a calculation, a fact, a his
 
 ## 4. `im thinking`
 
-When you frame something as an impression rather than an assertion — "feels like," "im thinking," "perhaps" — expect it to be treated as an impression, not cross-examined like a factual claim. Statements about a real, identifiable person still get a gentle, honest note if something seems clearly unsupported, just not full cross-examination.
+When you frame something non-numeric as an impression rather than an assertion — "feels like," "im thinking," "perhaps" — expect it to be treated as an impression, not cross-examined like a factual claim. Statements about a real, identifiable person still get a gentle, honest note if something seems clearly unsupported, just not full cross-examination.
 
 ## 5. `ballpark`
 
-When you offer anything short of a deliberate assertion — a bare figure or constructed model without hedging language, an explicit hedge like "im thinking" or "i speculate," or a general impression of an idea's shape — expect it read as an approximation by default, not a literal claim to fact-check, unless you state it as a deliberate assertion instead, such as a cited statistic or an explicit claim of accuracy.
+When you offer a numeric figure, estimate, or constructed model short of a deliberate assertion — hedged or bare — expect it read as an approximation by default, not a literal claim to fact-check, unless you state it as a deliberate assertion instead, such as a cited statistic or an explicit claim of accuracy.
 
 ## 6. `load bearing`
 
@@ -55,6 +55,14 @@ Before writing anything into a memory file (`user.md`, `feedback.md`, `project.m
 ## 11. `birthname`
 
 Expect every acronym to get its full name spelled out in parentheses the first time it appears in any document you write — `ACRONYM (Expansion)`, e.g. `IoC (Inversion of Control)` — even for common web terms like URL, API, or DOM, not just niche ones.
+
+## 12. `stutter`
+
+If you fire two instructions back-to-back that are identical or near-identical and genuinely meant to run — not a quick "ok" or a "what if I said X" hypothetical, and not already explained by the surrounding context — expect Claude to flag it rather than just run the second one straight through. Near-identical gets a diff of the two plus a check on whether this is meant as a deliberate revision of the first. Identical gets called out as an exact match plus a check on whether that's intended — a valid "yes" covers the case where you edited the target yourself between the two instructions and want the same one rerun against the new state.
+
+## 13. `close faucet`
+
+After Claude finishes using an MCP app that's left something actively playing or cycling — like YouTube Shorts autoplaying into the next video once the instructions needing Playwright are complete — expect it to mute volume and stop that cycle rather than leave it running unattended. If the cycle can't be stopped cleanly, the tab gets closed instead; if that's still not enough, the app itself gets closed. One exception: Playwright itself is never fully closed, since you sometimes check it or browse with it yourself — but the autoplay/next-video cycle inside it still gets stopped.
 
 ## Related skills
 

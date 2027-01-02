@@ -14,7 +14,7 @@ Every way this skill can be invoked, and what happens for each:
 
 | You type | What happens |
 | --- | --- |
-| `commit` — repo exists | Reviews the repository, stages only relevant files, checks for secrets and stray files, drafts the message (subject and body both), creates the commit, and pushes it — setting up tracking with `-u` if there's no upstream yet. Nothing to commit, or a rejected push, is reported instead of being forced through. |
+| `commit` — repo exists | Reviews the repository, stages everything changed (or just the files you name), checks for secrets and stray files, drafts the message (subject and body both), creates the commit, and pushes it — setting up tracking with `-u` if there's no upstream yet. Nothing to commit, or a rejected push, is reported instead of being forced through. |
 | `commit` — repo exists, no remote, or more than one with no tracked upstream | You are asked for a remote URL, or which one to use. |
 | `commit` — detached HEAD or mid-merge/rebase | Failed, with the reason — nothing gets staged. |
 | `commit` — no repo here | Cannot be executed — no git repository exists here, and this skill doesn't create one. |
